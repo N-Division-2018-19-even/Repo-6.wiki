@@ -18,9 +18,9 @@ Results of the literature survey:
 
 | **Observation from literature survey** |  Requirements |
 | --- | --- |
-| Based on the dimensions of a normal Gaming machine. | 1feet x 1 feet is the ideal dimensions. |
+| Based on the dimensions of a normal Gaming machine. | 1 feet x 1 feet is the ideal dimensions. |
 | Based on the cost of completing products in the markets. | Cost of the product should lie within the range of Rs 3000 to Rs 4000. |
-| Based on many gaming machines available in the market. | The machine can be operated through a controller or a mobile device. |
+| Based on many gaming machines available in the market. | The machine should be remotely operated. |
 | Based on the recent observations on gaming machine users. | The machine is most suitable for people of age group above 15 years old. |
 
 List of design objectives:
