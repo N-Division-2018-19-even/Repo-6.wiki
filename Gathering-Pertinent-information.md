@@ -20,6 +20,7 @@ https://i2.wp.com/makezine.com/wp-content/uploads/2015/06/thingy.jpg?resize=1200
 
 [https://www.youtube.com/watch?v=fSOlMGveK8I](https://www.youtube.com/watch?v=fSOlMGveK8I) Maze of cardboards [DIY]
 
+![](![hqdefault](https://user-images.githubusercontent.com/46956369/52101838-6d2e0280-2603-11e9-9c74-109fc08248fb.jpg))
 
 [https://www.youtube.com/watch?v=wlBDWM9Ci3A](https://www.youtube.com/watch?v=wlBDWM9Ci3A) Gumball [DIY]
 
