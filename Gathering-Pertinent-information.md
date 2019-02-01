@@ -19,6 +19,7 @@ https://i2.wp.com/makezine.com/wp-content/uploads/2015/06/thingy.jpg?resize=1200
 [https://www.youtube.com/watch?v=bvfoRL-Ul3c](https://www.youtube.com/watch?v=bvfoRL-Ul3c)  Pinball [DIY]
 
 [https://www.youtube.com/watch?v=fSOlMGveK8I](https://www.youtube.com/watch?v=fSOlMGveK8I) Maze of cardboards [DIY]
+https://www.google.com/search?biw=1536&bih=723&tbm=isch&sa=1&ei=O7ZTXKSnAob08AW3h7eIAw&q=maze+gaming+machine+hamster&oq=maze+gaming+machine+hamster&gs_l=img.3...10854.12818..13605...0.0..0.267.1776.0j1j7......1....1..gws-wiz-img.JHh7TDAjNPQ
 
 
 [https://www.youtube.com/watch?v=wlBDWM9Ci3A](https://www.youtube.com/watch?v=wlBDWM9Ci3A) Gumball [DIY]
