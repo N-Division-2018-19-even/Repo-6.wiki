@@ -40,6 +40,7 @@ Constraints:
 
 1. Cost of the machine should not exceed Rs 4000.
 2. Machine should not occupy more than 2 square feet of space.
+
 **Revised Problem Definition 1.2:**
 
 **&quot;Design a gaming machine for people of age group 15 – 40 years old which should be safe, user-friendly and cost efficient. Cost should not exceed Rs 4000 and the machine should not occupy more than 2 square feet of space.&quot;**
