@@ -2,7 +2,7 @@
 
 | **Questions such as** | **This question helps the designer to** |
 | --- | --- |
-| What age group of is the targeted user? | Identify client&#39;s objective. |
+| What age group is the targeted user? | Identify client&#39;s objective. |
 | What other preferences you might have. | Identify client&#39;s objective |
 | What type of gaming machine is preferred? | Identify client&#39;s objective |
 | What type of gaming machine is preferred? | Identify client&#39;s constraints. |
