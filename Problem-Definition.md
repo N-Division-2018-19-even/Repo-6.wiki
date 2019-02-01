@@ -1,3 +1,7 @@
+Designers : Vinay Itagi(1413), Devika Prasad(1443), Shambu Valasang(1459), Sai Vrinda(1441)
+
+Client : Mr. Raghuraja Adi 
+
 **Problem Definition:**
 
 | **Questions such as** | **This question helps the designer to** |
@@ -24,7 +28,7 @@ List of design objectives:
 
 1. The gaming machine should be safe.
 2. The gaming machine should be affordable.(less initial cost, low maintenance)
-3. Machine should be user-friendly.
+3. Machine should be user-friendly.(easy to use, easy to control)
 
 | **Goals** | **Safety** | **Cost efficient** | **User-friendly** | **Score** |
 | --- | --- | --- | --- | --- |
