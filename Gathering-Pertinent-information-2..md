@@ -27,7 +27,6 @@ https://i2.wp.com/makezine.com/wp-content/uploads/2015/06/thingy.jpg?resize=1200
 
 
 
-
 Different types of gaming:
 
 ### 1. Massively Multiplayer Online (MMO)
