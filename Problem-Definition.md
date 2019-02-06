@@ -49,11 +49,11 @@ Constraints:
 2. Machine should not occupy more than 2 square feet of space.
 3. The machine should have minimum 3 levels.
 4. At least 300 users should be able to play before a maintenance.
-5. The sensitivity of the movement of the board should be very high with respect to commands.
+5. The sensitivity of the movement of the board should be at most 20 degrees of angle with respect to commands.
 
 **Revised Problem Definition 1.2:**
 
-**&quot;Design a gaming machine for people of age group 15 years old and above which should be interactive, user-friendly, cost efficient, entertaining and it has to be Aesthetically pleasing. Cost of the machine should not exceed Rs 4000. Machine should not occupy more than 2 square feet of space. The machine should have minimum 3 levels. At least 300 users should be able to play before a maintenance. The sensitivity of the movement of the board should be very high with respect to commands.&quot;**
+**&quot;Design a gaming machine for people of age group 15 years old and above which should be interactive, user-friendly, cost efficient, entertaining and it has to be Aesthetically pleasing. Cost of the machine should not exceed Rs 4000. Machine should not occupy more than 2 square feet of space. The machine should have minimum 3 levels. At least 300 users should be able to play before a maintenance. The sensitivity of the movement of the board should be at most 20 degrees of angle with respect to commands.&quot;**
 
 List of functions:
 
@@ -66,4 +66,4 @@ List of functions:
 
 **Revised Problem Definition 1.3:**
 
-**&quot;Design a gaming machine for people of age group 15 years old and above which should be interactive, user-friendly, cost efficient, entertaining and it has to be Aesthetically pleasing. Cost of the machine should not exceed Rs 4000. Machine should not occupy more than 2 square feet of space. The machine should have minimum 3 levels. At least 300 users should be able to play before a maintenance. The sensitivity of the movement of the board should be very high with respect to commands. It should indicate after every level completion in the given time. It should indicate with a beep after every 1 minute. It should receive the commands from the controller to perform respective actions. The movement of the maze should be such that the ball can be maneuvered to the finishing part of the level. It should indicate a green light after completion of the game.&quot;**
+**&quot;Design a gaming machine for people of age group 15 years old and above which should be interactive, user-friendly, cost efficient, entertaining and it has to be Aesthetically pleasing. Cost of the machine should not exceed Rs 4000. Machine should not occupy more than 2 square feet of space. The machine should have minimum 3 levels. At least 300 users should be able to play before a maintenance. The sensitivity of the movement of the board should be at most 20 degrees of angle with respect to commands. It should indicate after every level completion in the given time. It should indicate with a beep after every 1 minute. It should receive the commands from the controller to perform respective actions. The movement of the maze should be such that the ball can be maneuvered to the finishing part of the level. It should indicate a green light after completion of the game.&quot;**
