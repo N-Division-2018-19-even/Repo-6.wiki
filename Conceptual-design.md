@@ -33,6 +33,21 @@ Notification
 | 5         | Finishes the game          |                                       |
 | 6         |                            | Indicates that the game has completed |
 
+
+
+
+
+
+
+
+**Glass Box**
+
+![screenshot 5](https://user-images.githubusercontent.com/46956369/52698257-23e19980-2f99-11e9-93c4-e00074e7ff93.png)
+
+
+
+
+
 ## Morphological chart:
 
 Functions|Mean 1|Mean 2|Mean 3|Mean 4
