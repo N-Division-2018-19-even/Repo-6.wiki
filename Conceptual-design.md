@@ -39,7 +39,7 @@ Functions|Mean 1|Mean 2|Mean 3|Mean 4
 -|-|-|-|-
 Input Commands|Hand Gesture|Mobile Gesture|Buttons
 Notifications|LED bulb|Beep|Display|Voice
-Movement|Ball and socket movement|Arm movement|Lead screw
+Movement|Pulley Mechanism|X-Y movement using bell drives or wheels| Rotatory movement
 
 
 
