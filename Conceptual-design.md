@@ -52,7 +52,7 @@ Functions|Mean 1|Mean 2|Mean 3|Mean 4
 -|-|-|-|-
 Input Commands|Hand Gesture|Mobile Gesture| Buttons |DIY controllers
 Notifications|LED bulb|Beep|Display|Voice
-Movement|Pulley Mechanism|X-Y movement using bell drives or wheels| Rotatory movement
+Movement|Pulley Mechanism|X-Y movement using belt drives or wheels| Rotatory movement
 
 
 
