@@ -6,13 +6,8 @@
 
 ![screenshot 3](https://user-images.githubusercontent.com/46955494/52699152-1b8a5e00-2f9b-11e9-8ea2-15f38baf1772.png)
 
-Functions:
+**User interaction - System Behavior table**
 
-Input commands
-
-Movement
-
-Notification
 
 |           | **Input commands**         |                                       |
 |-----------|----------------------------|---------------------------------------|
@@ -35,6 +30,9 @@ Notification
 
 
 
+**Functional Tree**
+
+![screenshot 4](https://user-images.githubusercontent.com/46955494/52699297-715f0600-2f9b-11e9-9884-590a5c4335b3.png)
 
 
 
@@ -52,7 +50,7 @@ Notification
 
 Functions|Mean 1|Mean 2|Mean 3|Mean 4
 -|-|-|-|-
-Input Commands|Hand Gesture|Mobile Gesture|Buttons
+Input Commands|Hand Gesture|Mobile Gesture| Buttons |DIY controllers
 Notifications|LED bulb|Beep|Display|Voice
 Movement|Pulley Mechanism|X-Y movement using bell drives or wheels| Rotatory movement
 
