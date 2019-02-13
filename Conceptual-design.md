@@ -33,6 +33,15 @@ Notification
 | 5         | Finishes the game          |                                       |
 | 6         |                            | Indicates that the game has completed |
 
+## Morphological chart:
+
+Functions|Mean 1|Mean 2|Mean 3|Mean 4
+-|-|-|-|-
+Input Commands|Hand Gesture|Mobile Gesture|Buttons
+Notifications|LED bulb|Beep|Display|Voice
+Movement|Ball and socket movement|Arm movement|Lead screw
+
+
 
 
 
