@@ -2,7 +2,7 @@
 
 | **Objectives**         | **Weightage** |
 |------------------------|---------------|
-| Interaction            |     6         |
+| Interaction            |     5         |
 | Cost efficient         |     4         |
 | User-friendly          |     5         |
 | Entertainment          |     7         |
@@ -12,7 +12,7 @@
 
 | **Objectives**             | **Weightage** | **Design Idea 1** | **Design idea 2** | **Design idea 3** | **Design idea 4** |
 |----------------------------|---------------|-------------------|-------------------|-------------------|-------------------|
-| **Interaction**            | 6             |Datum                   |0                   |0                   |0                   |
+| **Interaction**            | 5             |Datum                   |0                   |0                   |0                   |
 | **Cost efficient**         | 4             |Datum                   |-                   |++                  |0                   |
 | **User-friendly**          | 5             |Datum                   |-                   |+                   |+                   |
 | **Entertainment**          | 7             |Datum                   |+                   |0                   |++                   |
