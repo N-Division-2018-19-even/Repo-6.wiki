@@ -55,6 +55,13 @@ Notifications|LED bulb|Beep|Display|Voice
 Movement|Pulley Mechanism|X-Y movement using belt drives or wheels| Rotatory movement
 
 
+conceptual designs
+ 
+1.![img-20190214-wa0127](https://user-images.githubusercontent.com/46927548/52830792-345c5600-30f8-11e9-9a0c-842d146d2512.jpg)
+
+
+
+
 
 
 
