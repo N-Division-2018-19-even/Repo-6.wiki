@@ -63,6 +63,8 @@ Movement|Pulley Mechanism|X-Y movement using belt drives or wheels| Rotatory mov
 ![img-20190214-wa0126](https://user-images.githubusercontent.com/46927548/52831098-5b675780-30f9-11e9-9de5-c9fc661493d6.jpg)
 3.
 ![07229c83-8f9e-4fbb-b52c-38ecdbcacca6](https://user-images.githubusercontent.com/46956369/52835401-5d86e180-310c-11e9-83cb-7c31a7715624.jpg)
+4.
+![2e707c40-449d-4ba8-8680-c1ad61358328](https://user-images.githubusercontent.com/46956369/52835496-a3dc4080-310c-11e9-83ff-43bfea05fd3a.jpg)
 
 
 
