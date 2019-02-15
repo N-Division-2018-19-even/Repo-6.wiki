@@ -57,9 +57,10 @@ Movement|Pulley Mechanism|X-Y movement using belt drives or wheels| Rotatory mov
 
 # Conceptual designs diagram
  
-1.![img-20190214-wa0127](https://user-images.githubusercontent.com/46927548/52830792-345c5600-30f8-11e9-9a0c-842d146d2512.jpg)
+1.![339fed3b-a64b-4030-9bb5-581f35965a42](https://user-images.githubusercontent.com/46956369/52835291-d9ccf500-310b-11e9-8b1f-894a436a7eaa.jpg)
 
-2.![img-20190214-wa0126](https://user-images.githubusercontent.com/46927548/52831098-5b675780-30f9-11e9-9de5-c9fc661493d6.jpg)
+2.
+![img-20190214-wa0126](https://user-images.githubusercontent.com/46927548/52831098-5b675780-30f9-11e9-9de5-c9fc661493d6.jpg)
 
 
 
