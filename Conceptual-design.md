@@ -59,7 +59,8 @@ conceptual designs
  
 1.![img-20190214-wa0127](https://user-images.githubusercontent.com/46927548/52830792-345c5600-30f8-11e9-9a0c-842d146d2512.jpg)
 
-2.![img-20190214-wa0127](https://user-images.githubusercontent.com/46927548/52830792-345c5600-30f8-11e9-9a0c-842d146d2512.jpg)
+2.![img-20190214-wa0126](https://user-images.githubusercontent.com/46927548/52831098-5b675780-30f9-11e9-9de5-c9fc661493d6.jpg)
+
 
 
 
