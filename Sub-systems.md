@@ -10,9 +10,13 @@
 **Interaction details:**
 
 **1.Energy interactions**:Energy that must be transmitted or shielded between the sub systems.
+
 **2.Data interactions** :Signals(tactile,acoustic,electrical,visual,etc) that must be processed from one system to the next.
+
 **3.Material interactions**: Solids,liquids and gases that flow from one sub system to next. 
-**4.Spactial interactions**: Geometrical dimensions,degrees of freedom,tolerances and constraints that must be maintained between the sub systems.
+
+**4.Spatial interactions**: Geometrical dimensions,degrees of freedom,tolerances and constraints that must be maintained between the sub systems.
+
 
 **Comparison with respect to Sub system 1:**
 
