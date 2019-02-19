@@ -22,10 +22,10 @@
 
 |                      | Sub System 2 | Sub System 3 | Sub System 4 |
 |----------------------|--------------|--------------|--------------|
-| Energy Interaction   |              |              |              |
-| Data Interaction     |              |              |              |
-| Material Interaction |              |              |              |
-| Spatial Interaction  |              |              |              |
+| Energy Interaction   |   0          |      1       |     0        |
+| Data Interaction     |   1          |      1       |     0        |
+| Material Interaction |   0          |      0       |     0        |
+| Spatial Interaction  |   0          |      0       |     0        |
 * Explanation:      
 
 **Comparison with respect to Sub System 2:**
