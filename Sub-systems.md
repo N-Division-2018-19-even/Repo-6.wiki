@@ -26,7 +26,8 @@
 | Data Interaction     |   1          |      1       |     0        |
 | Material Interaction |   0          |      0       |     0        |
 | Spatial Interaction  |   0          |      0       |     0        |
-* Explanation:      
+
+* Explanation: **1.Energy interactions:
 
 **Comparison with respect to Sub System 2:**
 
