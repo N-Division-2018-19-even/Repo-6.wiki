@@ -1,5 +1,8 @@
 **Clustering of sub functions and functions into sub systems in glass box:**
 
+![screenshot 22](https://user-images.githubusercontent.com/46933601/53087720-d1225780-352d-11e9-9166-56bd8b131204.png)
+
+
 
 
 **Identified Sub System list:**
