@@ -84,7 +84,7 @@ Design 4:
 
 **Functional tree vs component hierarchy**
 
-![screenshot 12](https://user-images.githubusercontent.com/46933601/53082703-6c61ff80-3523-11e9-8f77-2cbac062eb9e.png)
+![screenshot 18](https://user-images.githubusercontent.com/46933601/53085594-3cb5f600-3529-11e9-8f00-bf02ff3a77e8.png)
 
 **Interaction details:**
 
