@@ -12,7 +12,8 @@
 
 **Functional tree vs component hierarchy**
 
-![screenshot 12](https://user-images.githubusercontent.com/46933601/53082703-6c61ff80-3523-11e9-8f77-2cbac062eb9e.png)
+![screenshot 18](https://user-images.githubusercontent.com/46933601/53087631-9b7d6e80-352d-11e9-85e9-4183e408ab21.png)
+
 
 **Interaction details:**
 
