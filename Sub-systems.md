@@ -7,6 +7,10 @@
 | **3.**      |Movement                    |         
 | **4.**      |Notification system         |      
 
+**Functional tree vs component hierarchy**
+
+![screenshot 12](https://user-images.githubusercontent.com/46933601/53082703-6c61ff80-3523-11e9-8f77-2cbac062eb9e.png)
+
 **Interaction details:**
 
 **1.Energy interactions**:Energy that must be transmitted or shielded between the sub systems.
