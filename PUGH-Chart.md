@@ -17,7 +17,7 @@
 | **User-friendly**          | 5             |Datum                   |-                   |+                   |+                   |
 | **Entertainment**          | 7             |Datum                   |+                   |0                   |++                   |
 | **Aesthetically pleasing** | 6             |Datum                   |+                   |-                   |++                   |
-| **+ Score**                |               |0                   |13                   |13                   |35                   |
+| **+ Score**                |               |0                   |13                   |13                   |31                   |
 | **-Score**                 |               |0                   |9                   |6                   |0                   |
 | **Total**                  |               |0                   |4                   |7                   |31                   |
 
