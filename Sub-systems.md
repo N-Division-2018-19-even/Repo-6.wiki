@@ -65,7 +65,7 @@ In this context '1' refers to yes and '0' refers to no.
 | Energy Interaction   |       1      |      1       |      0       |
 | Data Interaction     |       1      |      0       |      0       |
 | Material Interaction |       0      |      0       |      0       |
-| Spatial Interaction  |       0      |      1       |      0        |
+| Spatial Interaction  |       0      |      1       |      1        |
  * Explanation: 
 
 **1.Energy interaction**: There is direct flow of energy between sub systems 3 , 1 and 3 , 2 because notification, sensing and movement need a power supply.
@@ -74,7 +74,7 @@ In this context '1' refers to yes and '0' refers to no.
 
 **3.Material interaction**: There will be no material flows in between the sub systems with respect to sub system 3.
 
-**4.Spatial interaction**: There will be spatial interactions between sub system 3 with respect to sub system 2.because sensors will be embedded on the movement subsystem 
+**4.Spatial interaction**: There will be spatial interactions between sub system 3 with respect to sub system 2 and 4. because sensors will be embedded on the movement subsystem and similarly notification system will be also attached to the movement subsystem.
 
 **Comparison with respect to system 4:**
 
@@ -83,7 +83,7 @@ In this context '1' refers to yes and '0' refers to no.
 | Energy Interaction   |  0            |     1         |      0        |
 | Data Interaction     |      0        |      1        |       0      |
 | Material Interaction |      0        |     0         |         0     |
-| Spatial Interaction  |       0       |       0       |          0    |
+| Spatial Interaction  |       0       |       1       |          0    |
 * Explanation:  
 
 **1.Energy interaction**: There is direct flow of energy between sub systems 4,2 because notification and sensing need a power supply.
@@ -92,4 +92,4 @@ In this context '1' refers to yes and '0' refers to no.
      
 **3.Material interaction**: There will be no material flows in between the sub systems with respect to sub system 4.
 
-**4.Spatial interaction**: There will be no spatial interactions between sub systems with respect to sub system 1. 
+**4.Spatial interaction**: There will be spatial interactions between sub systems 2 and 4. because Notification system is attached to the movement system.
