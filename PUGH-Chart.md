@@ -64,3 +64,7 @@ Design 4:
 | User-friendly          |  5           | Its very easy to handle and quite good with reception and execution of commands.              |
 | Entertainment          |   14          | The movements it does is actually quite entertaining along with the movements of the ball              |
 | Aesthetically pleasing |     12       |Its very pleasing to the eyes of the users due its movements and structure.               |
+
+**Clustering of sub functions and functions into sub systems in glass box:**
+
+![screenshot 16 _li](https://user-images.githubusercontent.com/46933601/53082387-c0b8af80-3522-11e9-94e1-6bda730d59aa.jpg)
