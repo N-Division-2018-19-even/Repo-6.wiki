@@ -1,6 +1,6 @@
 **Identified Sub System list:**
 
-| **Sl. No.** | **Justification**          |
+| **Sl. No.** | **Subsystems**          |
 |-------------|----------------------------|
 | **1.**      |Coding system               |   
 | **2.**      |Sensing system              |   
