@@ -4,4 +4,10 @@
 
 # # Bill of materials
 
-|Sl.no|Part name|Material with which the part is made up|Quantity required|Fabrication process if needed|
+|Sl.no|Part name|Material with |Quantity required|Fabrication process if |
+|     |         |which the part|                 | needed                | 
+|     |         | is made up   |                 |                       |
+------------------------------------------------------------------------
+| 1    |    Maze base,
+     |               |                 |                     |
+    
