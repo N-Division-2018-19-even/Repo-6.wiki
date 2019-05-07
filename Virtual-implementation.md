@@ -4,7 +4,7 @@
 
 # # Bill of materials
 
-Sl. No	Part Name	Material with which the part is made up	Description about part  	Quantity required	Fabrication process if needed
+|Sl. No	Part Name|Material with which the part is made up|Description about part|Quantity required|Fabrication process if needed
 1	Maze base, Input system	Foam sheets	Smooth surface, light weight and stable
 (25x25) cm	2	Cutting and Pasting
 2	IR Obstacle Sensors	----	Operating voltage (2-3 V)
