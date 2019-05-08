@@ -1,3 +1,3 @@
-# Maze system
+# Fabrication
 
-For constructing maze system we require a foam sheet of 4mm thickness with dimensions 30cm*30cm and acrylic sheet of thickness 4mm dimensions 25cm*25cm,30cm*30cm of quantity 2.Fabrication 
+For constructing maze system we require a foam sheet of 4mm thickness with dimensions 30cm*30cm and acrylic sheet of thickness 5mm dimensions 25cm*25cm,thickness of 4mm 35cm*35cm of quantity two.Fabrication process is needed to cut and sand the foam sheet to prepare the base of the maze system.Laser cutting process also carried out to cut the acrylic sheet to construct the maze walls.
