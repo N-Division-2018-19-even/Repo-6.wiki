@@ -26,5 +26,7 @@
 |--|---|---|---|--|
 |1|Foam sheets|Fairly tough and lightweight| 4mm*(30cm * 30cm)|Cutting and Drilling|
 |2|Acrylic sheets|Regular|1*(35cm * 35cm * 4mm) and 1*(25cm* 25cm *5mm)|Laser cutting|
+
+
 Circuit Diagram: 
 ![Screenshot (17)](https://user-images.githubusercontent.com/46933601/57352815-27458500-7184-11e9-9bda-c23e036ef46b.png)
