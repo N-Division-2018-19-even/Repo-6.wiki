@@ -19,6 +19,8 @@
 # **Maze system**
 
 ![Screenshot (10)](https://user-images.githubusercontent.com/46956369/57320816-6a204200-711d-11e9-915d-321ab7593b7d.jpg)
+![Screenshot (20)](https://user-images.githubusercontent.com/46927548/57352136-08de8a00-7182-11e9-821f-499a39f9d5f8.png)
+
 
 |SL.No|Material|Description|Quantity|Fabrication|
 |--|---|---|---|--|
