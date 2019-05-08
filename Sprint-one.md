@@ -4,9 +4,10 @@
 
 We require 4 foam strips of length 40 cm and breadth 5 cm  and another 4 of length 30 and 5 cm which should be fabricated using hexa tool and for two them we should have a 4 cm hole in the middle so that we can fix the dc motors. and all the 8 motors should be attached to form 2 square frames using L clamps and nuts and bolts.
 
-Photo of the system:
+### Photo of the system:
+![1e48e6f4-ce24-4eb4-8627-252f7dc1d812](https://user-images.githubusercontent.com/46956369/57353318-aedfc380-7185-11e9-8516-dbddaf25ce67.jpg)
 
-/*ANDROID ARDUINO BLUETOOTH RC CAR  */ 
+ARDUINO CODE 
 
 //this is arduino code//`
 
